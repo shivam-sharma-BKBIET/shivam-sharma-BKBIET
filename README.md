@@ -48,16 +48,14 @@
 
 ## 🚀 Featured Projects
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=YOUR_USERNAME&repo=AI-Resume-Analyzer&theme=tokyonight" />
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=YOUR_USERNAME&repo=Automation-ML-Toolbox&theme=tokyonight" />
-</p>
-
 🔹 **AI Resume Analyzer & Job Matcher**  
-🔹 **ManuBased Automation ML Toolbox**  
-🔹 **WhatsApp Automation System (Twilio)**  
-🔹 **Laptop Price Prediction Model**  
+🔗 https://github.com/shivam-sharma-BKBIET
 
+🔹 **ManuBased Automation ML Toolbox**  
+
+🔹 **WhatsApp Automation System (Twilio)**  
+
+🔹 **Laptop Price Prediction Model**
 ---
 
 ## 🏆 Achievements
