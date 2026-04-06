@@ -60,10 +60,6 @@
 
 ## 🏆 Achievements
 
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=YOUR_USERNAME&theme=radical&no-frame=true&margin-w=10" />
-</p>
-
 - 🏅 Built multiple AI-based real-world projects  
 - 🏅 Developed automation systems across platforms  
 - 🏅 Strong foundation in ML, Data Science & AI  
@@ -86,13 +82,13 @@
 ## 🌐 Connect With Me
 
 <p align="center">
-  <a href="mailto:your@email.com">
+  <a href="mailto:shivamwebcontact@gmail.com">
     <img src="https://img.icons8.com/color/48/gmail.png"/>
   </a>
-  <a href="https://linkedin.com/in/YOUR_LINKEDIN">
+  <a href="www.linkedin.com/in/shivam-sharma-91123127b">
     <img src="https://img.icons8.com/color/48/linkedin.png"/>
   </a>
-  <a href="https://github.com/YOUR_USERNAME">
+  <a href="https://github.com/shivam-sharma-BKBIET">
     <img src="https://img.icons8.com/material-rounded/48/github.png"/>
   </a>
 </p>
