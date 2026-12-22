@@ -1,10 +1,21 @@
+![Shivam Sharma — developer portfolio](banner.svg)
+
 # Shivam Sharma
 
 **AI/ML Developer · Python · NLP · Software Testing & Automation**
 
-B.Tech Computer Science & Engineering (AI) student at B.K. Birla Institute of Engineering & Technology, Pilani. I enjoy building practical AI applications, testing software workflows and turning data into useful decisions.
+
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Shivam%20Sharma-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shivam-sharma-91123127b/) [![Portfolio](https://img.shields.io/badge/Portfolio-View%20work-24292F?style=flat-square&logo=github&logoColor=white)](https://zesty-paprenjak-41be8d.netlify.app) [![Email](https://img.shields.io/badge/Email-Get%20in%20touch-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:shivamwebcontact@gmail.com)
+
+## About Me
+
+I’m a B.Tech Computer Science & Engineering (Artificial Intelligence) student at B.K. Birla Institute of Engineering & Technology, Pilani, with hands-on AI/ML internship experience at PIEDS, BITS Pilani. I enjoy solving practical problems with Python, NLP and machine learning, and making software easier to use and test.
+
+- **What I build:** AI applications, automation utilities and data-driven web tools.
+- **What I care about:** clear, reliable user workflows, model evaluation, debugging and QA.
+- **Current interests:** AI product evaluation, prompt testing and applied machine learning.
+- **Project focus:** DarkGuard, a browser extension project exploring deceptive e-commerce UI patterns and testing using Playwright.
 
 ## Experience
 
@@ -24,6 +35,25 @@ Worked with predictive machine learning and model optimization.
 | **AI Resume Analyzer & Job Matcher** | NLP-based resume parsing and job matching; an earlier Python/Streamlit implementation and a newer web application. | [Python version](https://github.com/shivam-sharma-BKBIET/AI-Powered-Resume-Analyzer-And-Job-Matcher-) · [Web version](https://github.com/shivam-sharma-BKBIET/AI-Resume-Analyzer) · [Live demo](https://ai-resume-analyzer-zeta-lemon.vercel.app/) |
 | **Shree Shyam Misthan Bhandar** | Full-stack e-commerce storefront with product, order and account workflows. | [Repository](https://github.com/shivam-sharma-BKBIET/New.Shree.Shyam.Misthan.Bhandar) · [Live demo](https://new-shree-shyam-misthan-bhandar-oyek6vkng.vercel.app/) |
 | **Menu-Based Automation & ML Toolbox** | Python automation, predictive models and interactive utilities. | [Repository](https://github.com/shivam-sharma-BKBIET/MENU_BASED-Automation-ML-Project) |
+
+## Project preview
+
+**IntelliShop AI — shopping assistant interface**
+
+<p><img width="900" alt="IntelliShop AI live landing page with multimodal search" src="https://github.com/user-attachments/assets/1ce1ef22-2108-425d-91e8-4def758c8a94" /></p>
+
+## Live demo checks
+
+A focused, non-destructive browser smoke check on 23 December 2026:
+
+| Project | Observed result |
+| --- | --- |
+| IntelliShop AI | Sample laptop search returned three results and extracted the budget. |
+| VeloraMart | Category navigation inside the app showed three electronics products; product detail opened. |
+| AI Resume Analyzer | Landing and upload form opened; required-file validation displayed as expected. |
+| Shree Shyam Misthan Bhandar | Menu route rendered the product catalog. |
+
+These are interface smoke checks, not a full backend, security or performance audit.
 
 ## Technical toolkit
 
