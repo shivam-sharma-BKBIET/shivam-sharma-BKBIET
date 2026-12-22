@@ -18,10 +18,11 @@ Worked with predictive machine learning and model optimization.
 
 | Project | What it demonstrates | Explore |
 | --- | --- | --- |
-| **IntelliShop AI** | Agentic shopping assistant with product search, comparison, review analysis and recommendation explanations; documented demo fallback and test suite. | [Repository](https://github.com/shivam-sharma-BKBIET/IntelliShop-Ai) · [Demo](https://frontend-flax-nine-37.vercel.app/) |
+| **IntelliShop AI** | Agentic shopping assistant with product search, comparison, review analysis and recommendation explanations; documented demo fallback and test suite. | [Repository](https://github.com/shivam-sharma-BKBIET/IntelliShop-Ai) · [Live demo](https://frontend-flax-nine-37.vercel.app/) |
 | **Advanced ML Toolbox** | Interactive ML workflows, explainability, data quality and automation; separate backend/frontend and Docker configuration. | [Repository](https://github.com/shivam-sharma-BKBIET/Advanced-ML-TOOLBOX) |
-| **VeloraMart** | E-commerce testing storefront designed for dark-pattern detection and QA scenarios. | [Repository](https://github.com/shivam-sharma-BKBIET/VeloraMart) · [Demo](https://velora-mart-six.vercel.app/) |
-| **AI Resume Analyzer & Job Matcher** | NLP-based resume parsing and job matching; an earlier Python/Streamlit implementation and a newer web application. | [Python version](https://github.com/shivam-sharma-BKBIET/AI-Powered-Resume-Analyzer-And-Job-Matcher-) · [Web version](https://github.com/shivam-sharma-BKBIET/AI-Resume-Analyzer) |
+| **VeloraMart** | E-commerce testing storefront designed for dark-pattern detection and QA scenarios. | [Repository](https://github.com/shivam-sharma-BKBIET/VeloraMart) · [Live demo](https://velora-mart-six.vercel.app/) |
+| **AI Resume Analyzer & Job Matcher** | NLP-based resume parsing and job matching; an earlier Python/Streamlit implementation and a newer web application. | [Python version](https://github.com/shivam-sharma-BKBIET/AI-Powered-Resume-Analyzer-And-Job-Matcher-) · [Web version](https://github.com/shivam-sharma-BKBIET/AI-Resume-Analyzer) · [Live demo](https://ai-resume-analyzer-zeta-lemon.vercel.app/) |
+| **Shree Shyam Misthan Bhandar** | Full-stack e-commerce storefront with product, order and account workflows. | [Repository](https://github.com/shivam-sharma-BKBIET/New.Shree.Shyam.Misthan.Bhandar) · [Live demo](https://new-shree-shyam-misthan-bhandar-oyek6vkng.vercel.app/) |
 | **Menu-Based Automation & ML Toolbox** | Python automation, predictive models and interactive utilities. | [Repository](https://github.com/shivam-sharma-BKBIET/MENU_BASED-Automation-ML-Project) |
 
 ## Technical toolkit
