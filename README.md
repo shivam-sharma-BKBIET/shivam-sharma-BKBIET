@@ -6,7 +6,7 @@
 
 
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Shivam%20Sharma-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shivam-sharma-91123127b/) [![Portfolio](https://img.shields.io/badge/Portfolio-View%20work-24292F?style=flat-square&logo=github&logoColor=white)](https://zesty-paprenjak-41be8d.netlify.app) [![Email](https://img.shields.io/badge/Email-Get%20in%20touch-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:shivamwebcontact@gmail.com)
+[![Resume](https://img.shields.io/badge/Resume-View%20PDF-2563EB?style=flat-square&logo=readthedocs&logoColor=white)](Shivam_Sharma_Resume.pdf) [![LinkedIn](https://img.shields.io/badge/LinkedIn-Shivam%20Sharma-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shivam-sharma-91123127b/) [![Portfolio](https://img.shields.io/badge/Portfolio-View%20work-24292F?style=flat-square&logo=github&logoColor=white)](https://zesty-paprenjak-41be8d.netlify.app) [![Email](https://img.shields.io/badge/Email-Get%20in%20touch-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:shivamwebcontact@gmail.com)
 
 ## About Me
 
@@ -25,6 +25,13 @@ Worked on Python-based AI/ML applications, data preprocessing, model implementat
 **Machine Learning Intern · Linux World** | June–August 2025  
 Worked with predictive machine learning and model optimization.
 
+## Education & achievements
+
+- **B.Tech, Computer Science & Engineering (AI)** · BKBIET, Pilani · January 2023–present
+- **CGPA:** 7.9/10
+- **Hackathons:** 2nd place, Kalash Creative Hackathon (December 2026); Smart India Hackathon participant.
+- **Learning and certifications:** IIT Bombay Spoken Tutorial (C, C++, Python and Java), GenAI Analytics (Forage), Cybersecurity (Deloitte).
+
 ## Selected projects
 
 | Project | What it demonstrates | Explore |
@@ -35,6 +42,9 @@ Worked with predictive machine learning and model optimization.
 | **AI Resume Analyzer & Job Matcher** | NLP-based resume parsing and job matching; an earlier Python/Streamlit implementation and a newer web application. | [Python version](https://github.com/shivam-sharma-BKBIET/AI-Powered-Resume-Analyzer-And-Job-Matcher-) · [Web version](https://github.com/shivam-sharma-BKBIET/AI-Resume-Analyzer) · [Live demo](https://ai-resume-analyzer-zeta-lemon.vercel.app/) |
 | **Shree Shyam Misthan Bhandar** | Full-stack e-commerce storefront with product, order and account workflows. | [Repository](https://github.com/shivam-sharma-BKBIET/New.Shree.Shyam.Misthan.Bhandar) · [Live demo](https://new-shree-shyam-misthan-bhandar-oyek6vkng.vercel.app/) |
 | **Menu-Based Automation & ML Toolbox** | Python automation, predictive models and interactive utilities. | [Repository](https://github.com/shivam-sharma-BKBIET/MENU_BASED-Automation-ML-Project) |
+| **Text-to-Image Generation** | Python notebook exploring generation of visual outputs from text prompts using deep learning. | [Notebook](https://github.com/shivam-sharma-BKBIET/AI-Powered-Resume-Analyzer-And-Job-Matcher-/blob/main/Text__to_image_creating.ipynb) |
+
+**DarkGuard** is a separate browser-extension project focused on detecting deceptive e-commerce UI patterns. The related [VeloraMart testing storefront](https://github.com/shivam-sharma-BKBIET/VeloraMart) demonstrates e-commerce QA scenarios.
 
 ## Project preview
 
@@ -71,4 +81,4 @@ These are interface smoke checks, not a full backend, security or performance au
 
 ## Let's connect
 
-Open to internships and entry-level opportunities in applied AI/ML, software quality assurance, AI evaluation and Python development. [LinkedIn](https://www.linkedin.com/in/shivam-sharma-91123127b/) · [Portfolio](https://zesty-paprenjak-41be8d.netlify.app) · [Email](mailto:shivamwebcontact@gmail.com)
+Open to internships and entry-level opportunities in applied AI/ML, software quality assurance, AI evaluation and Python development. [Resume PDF](Shivam_Sharma_Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/shivam-sharma-91123127b/) · [Portfolio](https://zesty-paprenjak-41be8d.netlify.app) · [Email](mailto:shivamwebcontact@gmail.com)
