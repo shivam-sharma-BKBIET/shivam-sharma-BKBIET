@@ -1,110 +1,43 @@
-<h1 align="center">Hi 👋, I'm Shivam Sharma</h1>
-<h3 align="center">🚀 AI Engineer | Full Stack Developer | Building Smart Systems</h3>
+# Shivam Sharma
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?color=00F7FF&size=25&center=true&vCenter=true&width=600&lines=AI+Engineer+in+Making;Full+Stack+Developer;ML+%7C+DL+%7C+LLMs+Explorer;Building+Real-World+Projects" />
-</p>
+**AI/ML Developer · Python · NLP · Software Testing & Automation**
 
----
+B.Tech Computer Science & Engineering (AI) student at B.K. Birla Institute of Engineering & Technology, Pilani. I enjoy building practical AI applications, testing software workflows and turning data into useful decisions.
 
-## 🧑‍💻 About Me
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Shivam%20Sharma-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shivam-sharma-91123127b/) [![Portfolio](https://img.shields.io/badge/Portfolio-View%20work-24292F?style=flat-square&logo=github&logoColor=white)](https://zesty-paprenjak-41be8d.netlify.app) [![Email](https://img.shields.io/badge/Email-Get%20in%20touch-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:shivamwebcontact@gmail.com)
 
-<img align="right" alt="coding" width="300" src="https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif"/>
+## Experience
 
-- 🎓 B.Tech (Artificial Intelligence) Student  
-- 💡 Passionate about **AI, Automation & SaaS**  
-- ⚡ Love building **real-world scalable systems**  
-- 🌱 Currently learning **Computer Vision & MLOps**  
-- 🧠 Exploring **LLMs & Deep Learning**  
-- 🚀 Goal: Become a **Top AI Engineer**
+**AI/ML Intern · PIEDS, BITS Pilani** | May–July 2026  
+Worked on Python-based AI/ML applications, data preprocessing, model implementation and evaluation, API integration, testing and debugging.
 
----
+**Machine Learning Intern · Linux World** | June–August 2025  
+Worked with predictive machine learning and model optimization.
 
-## 🛠️ Tech Stack
+## Selected projects
 
-### 💻 Programming Languages
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,java,javascript&theme=dark" />
-</p>
+| Project | What it demonstrates | Explore |
+| --- | --- | --- |
+| **IntelliShop AI** | Agentic shopping assistant with product search, comparison, review analysis and recommendation explanations; documented demo fallback and test suite. | [Repository](https://github.com/shivam-sharma-BKBIET/IntelliShop-Ai) · [Demo](https://frontend-flax-nine-37.vercel.app/) |
+| **Advanced ML Toolbox** | Interactive ML workflows, explainability, data quality and automation; separate backend/frontend and Docker configuration. | [Repository](https://github.com/shivam-sharma-BKBIET/Advanced-ML-TOOLBOX) |
+| **VeloraMart** | E-commerce testing storefront designed for dark-pattern detection and QA scenarios. | [Repository](https://github.com/shivam-sharma-BKBIET/VeloraMart) · [Demo](https://velora-mart-six.vercel.app/) |
+| **AI Resume Analyzer & Job Matcher** | NLP-based resume parsing and job matching; an earlier Python/Streamlit implementation and a newer web application. | [Python version](https://github.com/shivam-sharma-BKBIET/AI-Powered-Resume-Analyzer-And-Job-Matcher-) · [Web version](https://github.com/shivam-sharma-BKBIET/AI-Resume-Analyzer) |
+| **Menu-Based Automation & ML Toolbox** | Python automation, predictive models and interactive utilities. | [Repository](https://github.com/shivam-sharma-BKBIET/MENU_BASED-Automation-ML-Project) |
 
-### 🌐 Web Development
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,react,streamlit&theme=dark" />
-</p>
+## Technical toolkit
 
-### 🤖 AI / ML
-<p align="center">
-  <img src="https://img.shields.io/badge/Machine%20Learning-00C853?style=for-the-badge&logo=tensorflow&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Deep%20Learning-FF1744?style=for-the-badge&logo=pytorch&logoColor=white"/>
-  <img src="https://img.shields.io/badge/NLP-2962FF?style=for-the-badge&logo=spacy&logoColor=white"/>
-</p>
+![Languages and tools](https://skillicons.dev/icons?i=python,java,cpp,c,js,html,css,flask,mysql,mongodb,git,github,vscode&perline=7&theme=dark)
 
-### ⚙️ Tools & Technologies
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,docker,linux,vscode&theme=dark" />
-</p>
+| AI & data | Engineering and QA |
+| --- | --- |
+| Machine learning, NLP, Pandas, NumPy, Matplotlib, Seaborn | API integration, debugging, Playwright, Git/GitHub, Flask, Streamlit |
 
----
+## GitHub activity
 
-## 🚀 Featured Projects
+<img alt="GitHub contribution streak" src="https://github-readme-streak-stats.herokuapp.com/?user=shivam-sharma-BKBIET&theme=tokyonight" />
 
-🔹 **AI Resume Analyzer & Job Matcher**  
-🔗 https://github.com/shivam-sharma-BKBIET
+<img alt="GitHub statistics" src="https://github-readme-stats.vercel.app/api?username=shivam-sharma-BKBIET&show_icons=true&theme=tokyonight" />
 
-🔹 **ManuBased Automation ML Toolbox**  
+## Let's connect
 
-🔹 **WhatsApp Automation System (Twilio)**  
-
-🔹 **Laptop Price Prediction Model**
----
-
-## 🏆 Achievements
-
-- 🏅 Built multiple AI-based real-world projects  
-- 🏅 Developed automation systems across platforms  
-- 🏅 Strong foundation in ML, Data Science & AI  
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight" height="160"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=tokyonight" height="160"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight"/>
-</p>
-
----
-
-## 🌐 Connect With Me
-
-<p align="center">
-  <a href="mailto:shivamwebcontact@gmail.com">
-    <img src="https://img.icons8.com/color/48/gmail.png"/>
-  </a>
-  <a href="www.linkedin.com/in/shivam-sharma-91123127b">
-    <img src="https://img.icons8.com/color/48/linkedin.png"/>
-  </a>
-  <a href="https://github.com/shivam-sharma-BKBIET">
-    <img src="https://img.icons8.com/material-rounded/48/github.png"/>
-  </a>
-</p>
-
----
-
-## ⚡ Current Focus
-
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?color=F700FF&size=22&center=true&vCenter=true&width=600&lines=Building+AI+SaaS+Products;Learning+LLMs+%26+MLOps;Scaling+Automation+Systems" />
-</p>
-
----
-
-## 🧠 Fun Fact
-
-```diff
-+ I don't just write code...
-+ I build intelligent systems 🚀
+Open to internships and entry-level opportunities in applied AI/ML, software quality assurance, AI evaluation and Python development. [LinkedIn](https://www.linkedin.com/in/shivam-sharma-91123127b/) · [Portfolio](https://zesty-paprenjak-41be8d.netlify.app) · [Email](mailto:shivamwebcontact@gmail.com)
